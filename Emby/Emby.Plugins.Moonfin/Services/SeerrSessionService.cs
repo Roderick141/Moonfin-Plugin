@@ -189,7 +189,7 @@ namespace Emby.Plugins.Moonfin.Services
                 var location = response.Headers.Location?.ToString();
                 _logger.Warn("Seerr returned a redirect (" + response.StatusCode + " -> " + (location ?? "?") + ")");
                 return ErrorResponse(502,
-                    "Seerr redirected the request. Verify the Seerr URL in Moonfin matches its public address "
+                    "Seerr redirected the request. Verify the Seerr URL in Media M8 matches its public address "
                     + "(scheme + sub-path), or bypass any reverse-proxy auth for the media server.",
                     "UPSTREAM_REDIRECT");
             }
@@ -259,11 +259,11 @@ namespace Emby.Plugins.Moonfin.Services
                 {
                     _logger.Warn("Seerr auth redirected (" + response.StatusCode + " -> "
                         + (response.Headers.Location?.ToString() ?? "?") + ") for user " + username
-                        + ". Check the Seerr URL configured in Moonfin matches the public address (scheme + sub-path).");
+                        + ". Check the Seerr URL configured in Media M8 matches the public address (scheme + sub-path).");
                     return new SeerrAuthResult
                     {
                         Success = false,
-                        Error = "Seerr redirected the login request. Verify the Seerr URL in Moonfin matches its public address (https and any sub-path)."
+                        Error = "Seerr redirected the login request. Verify the Seerr URL in Media M8 matches its public address (https and any sub-path)."
                     };
                 }
 

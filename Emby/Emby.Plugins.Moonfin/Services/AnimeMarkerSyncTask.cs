@@ -16,11 +16,11 @@ namespace Emby.Plugins.Moonfin.Services
     /// </summary>
     public class AnimeMarkerSyncTask : IScheduledTask
     {
-        public string Name => "Moonfin Anime Markers Sync";
+        public string Name => "Media M8 Anime Markers Sync";
         public string Key => "Moonfin.Anime.MarkerSync";
         public string Description =>
             "Fetches filler, canon and recap classifications for the anime in your library from AnimeFillerList. No account or API key is needed.";
-        public string Category => "Moonfin";
+        public string Category => "Media M8";
 
         // A run stops after this and leaves the rest for tomorrow.
         private static readonly TimeSpan RunBudget = TimeSpan.FromMinutes(45);

@@ -79,12 +79,12 @@
             hiddenRows: ['favoritepeople'],
             hiddenRowTabs: [],
             unsupported: {
-                'Connecting to this server': 'Moonbase for Plex serves Moonfin Web at /Moonfin/Web/ on its own port, 32500 by default. With Default Server URL empty, the app offers the Plex address Moonbase uses.',
-                'Seerr Integration': 'Moonfin apps sign each person in to Seerr with their own Plex account, so Seerr has to use Plex sign-in and know them as a user of this server.',
+                'Connecting to this server': 'Moonbase for Plex serves Media M8 Web at /Moonfin/Web/ on its own port, 32500 by default. With Default Server URL empty, the app offers the Plex address Moonbase uses.',
+                'Seerr Integration': 'Media M8 apps sign each person in to Seerr with their own Plex account, so Seerr has to use Plex sign-in and know them as a user of this server.',
                 'Anime Filler & Recap Markers': 'Moonbase for Plex runs the anime markers sync every night at 4:00. Fetch now gets one series right away.',
                 'Retro Games (EmulatorJS)': 'Plex has no game library type, so add a Plex library for your games, such as Other Videos pointed at the ROM folder, and pick it under Game libraries. Moonbase reads the ROMs itself, so mount that folder into the Moonbase container at the path Plex uses, or add a path mapping below the picker. For RomM, an empty Plex library is enough. Only people the Plex library is shared with see its games. Game details from the libretro and LaunchBox databases, arcade core picks and RomM accounts aren’t available on Plex.',
                 'Uploaded Themes': 'Moonbase for Plex keeps up to 5 themes. Apps pick up a new or changed theme the next time they sign in.',
-                'Web Plugin Status': 'Plex Web can’t load Moonfin add-ons, so this doesn’t apply on Plex.',
+                'Web Plugin Status': 'Plex Web can’t load Media M8 add-ons, so this doesn’t apply on Plex.',
                 'Smart Search': 'The index rebuilds a minute after Moonbase starts and every night at 3:00.',
                 'Defaults for Users': 'Moonbase for Plex doesn’t send Live TV recording notifications, so that switch is left out.',
                 'Calendar': 'Moonbase for Plex reads the calendar straight from Sonarr and Radarr, so set their addresses and API keys below. A reminder goes off within a few minutes of its episode or movie arriving in a library.',
@@ -94,7 +94,7 @@
             fieldNotes: {
                 MdblistOfficialListsEnabled: 'Lets apps show MDBList’s official charts (e.g. IMDb Top 250) as home rows without their own key. Moonbase for Plex fetches a list the first time an app asks for it and keeps it for a day.',
                 PublicServerUrl: 'The address Seerr reaches Moonbase at to send request and issue notifications, such as http://192.168.1.20:32500. Leave it empty and Moonbase registers the address you opened this page at.',
-                RecommendationsProviderEnabled: 'Ranks the similar titles Moonfin apps show, using each person’s own Plex libraries. Plex Web and other Plex apps keep Plex’s own similar titles. With this off, Moonfin apps work out similar titles on their own.'
+                RecommendationsProviderEnabled: 'Ranks the similar titles Media M8 apps show, using each person’s own Plex libraries. Plex Web and other Plex apps keep Plex’s own similar titles. With this off, Media M8 apps work out similar titles on their own.'
             },
             arr: true,
             gameFolders: true,
@@ -667,7 +667,7 @@
             + '<div class="checkboxContainer checkboxContainer-withDescription">'
             + '<label class="emby-checkbox-label"><input type="checkbox" id="EnableClientLogUpload" is="emby-checkbox" /><span>Enable client log upload</span></label>'
             + '<div class="fieldDescription"></div></div>';
-        card.querySelector('.fieldDescription').textContent = 'Lets Moonfin apps send diagnostic and crash reports to Moonbase, which writes them to its log and keeps the newest few below. This is what makes the app’s Send report to server button work. Reports have server addresses, IP addresses and access tokens stripped out before they leave the device.';
+        card.querySelector('.fieldDescription').textContent = 'Lets Media M8 apps send diagnostic and crash reports to Moonbase, which writes them to its log and keeps the newest few below. This is what makes the app’s Send report to server button work. Reports have server addresses, IP addresses and access tokens stripped out before they leave the device.';
         help.insertBefore(card, help.firstChild);
         addKeptReports(card);
     }

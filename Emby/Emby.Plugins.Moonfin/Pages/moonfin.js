@@ -863,7 +863,7 @@ define(['baseView', 'loading', 'emby-input', 'emby-button', 'emby-checkbox', 'em
     function describePushTest(result) {
         if (!result.pushEnabled) return 'Push is off, because the relay is switched off and there\'s no service account.';
         var devices = result.devices || [];
-        if (!devices.length) return 'You have no phone to send it to yet. Sign in to Moonfin on one, allow notifications there and try again.';
+        if (!devices.length) return 'You have no phone to send it to yet. Sign in to Media M8 on one, allow notifications there and try again.';
         var failed = devices.filter(function (device) { return !device.ok; });
         return 'Sent to ' + (devices.length - failed.length) + ' of your ' + plural(devices.length, 'device') + '.' + failed.map(function (device) {
             return ' ' + device.platform + ': ' + (device.dead ? 'this device no longer takes push, so it was removed.' : device.error || 'failed.');
@@ -889,7 +889,7 @@ define(['baseView', 'loading', 'emby-input', 'emby-button', 'emby-checkbox', 'em
             };
         }, function (result) {
             return 'Connected to RomM' + (result.version ? ' ' + result.version : '') + '. ' +
-                result.supportedPlatformCount + ' of its ' + result.platformCount + ' platforms play in Moonfin, with ' +
+                result.supportedPlatformCount + ' of its ' + result.platformCount + ' platforms play in Media M8, with ' +
                 result.supportedRomCount + ' games between them.';
         });
     }
@@ -3214,9 +3214,9 @@ define(['baseView', 'loading', 'emby-input', 'emby-button', 'emby-checkbox', 'em
     // throw anywhere above leaves the page spinning with nothing on screen.
     function reportConfigError(error) {
         loading.hide();
-        var message = error && error.message ? error.message : 'The Moonfin settings page hit an error. Check the browser console.';
+        var message = error && error.message ? error.message : 'The Media M8 settings page hit an error. Check the browser console.';
         if (Dashboard.alert) Dashboard.alert(message);
-        console.error('Moonfin config page error:', error);
+        console.error('Media M8 config page error:', error);
     }
 
     function loadConfigBackupStatus(view) {
@@ -3226,7 +3226,7 @@ define(['baseView', 'loading', 'emby-input', 'emby-button', 'emby-checkbox', 'em
                 banner.style.display = 'none';
                 return;
             }
-            view.querySelector('#MoonfinConfigBackupPath').textContent = status.backupPath || 'the Moonfin data folder';
+            view.querySelector('#MoonfinConfigBackupPath').textContent = status.backupPath || 'the Media M8 data folder';
             banner.style.display = '';
         }, function () {
             banner.style.display = 'none';
@@ -7194,7 +7194,7 @@ define(['baseView', 'loading', 'emby-input', 'emby-button', 'emby-checkbox', 'em
             .then(function(response) { return response.status === 404 ? null : parseJsonResponse(response); })
             .then(function(settings) {
                 if (request !== defaultsState.userRequest) return;
-                if (!settings) throw new Error(userName(id) + ' has no saved Moonfin settings yet. They need to sign in to Moonfin once first.');
+                if (!settings) throw new Error(userName(id) + ' has no saved Media M8 settings yet. They need to sign in to Media M8 once first.');
                 // Keeps an edit to the defaults made while this loaded.
                 collectActiveDefaults(view);
                 beginUserEdit(view, id, settings);
@@ -7398,7 +7398,7 @@ define(['baseView', 'loading', 'emby-input', 'emby-button', 'emby-checkbox', 'em
             if (!on.length) { text = 'Pick at least one profile.'; ok = false; }
             else if (state.users === 'pick' && !state.pickedUsers.length) { text = 'Add at least one user.'; ok = false; }
             else if (pick && !summary.count) { text = 'Choose at least one setting.'; ok = false; }
-            else if (destructive) text = 'Erases the Moonfin settings of ' + who + ' and starts them over from the ' + names + ' defaults, tailored settings included.';
+            else if (destructive) text = 'Erases the Media M8 settings of ' + who + ' and starts them over from the ' + names + ' defaults, tailored settings included.';
             else text = 'Writes ' + plural(pick ? summary.count : rows.length, pick ? 'picked default' : 'default') + ' into the ' + names + profileWord + ' of ' + who + '.';
         } else {
             var from = state.from ? userName(state.from) : '';
@@ -7483,7 +7483,7 @@ define(['baseView', 'loading', 'emby-input', 'emby-button', 'emby-checkbox', 'em
         var keys = pickedKeys(view, 'apply');
         var who = state.users === 'all' ? 'every user' : joinWithAnd(state.pickedUsers.map(userName));
         var message = reset
-            ? 'Reset ' + who + ' to the defaults?\n\nThis permanently erases their current Moonfin settings, device profiles and tailored settings included, and replaces them with the ' + joinWithAnd(on.map(function(e) { return e.label; })) + ' defaults.'
+            ? 'Reset ' + who + ' to the defaults?\n\nThis permanently erases their current Media M8 settings, device profiles and tailored settings included, and replaces them with the ' + joinWithAnd(on.map(function(e) { return e.label; })) + ' defaults.'
             : 'Apply the defaults to ' + who + '?\n\nEach default you push replaces that user\'s own choice for that setting. Everything else they chose stays.';
         if (!window.confirm(message)) return;
         var userIds = state.users === 'all' ? null : state.pickedUsers.slice();

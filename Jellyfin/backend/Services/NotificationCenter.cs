@@ -137,7 +137,7 @@ public sealed class NotificationCenter : IDisposable
     public Task<IReadOnlyList<PushDeviceOutcome>> SendTestAsync(Guid userId, CancellationToken cancellationToken)
     {
         var test = new UserNotification(
-            NotificationCategories.Test, "Moonfin Push Test", "Notifications are working properly!", string.Empty,
+            NotificationCategories.Test, "Media M8 Push Test", "Notifications are working properly!", string.Empty,
             KeepInHistory: false);
         _settings.NotifyUser(userId, InAppEvent(test, null));
         return _push.SendAsync(userId, ToPush(test), cancellationToken);

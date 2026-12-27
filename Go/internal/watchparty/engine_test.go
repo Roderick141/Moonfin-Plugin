@@ -600,7 +600,7 @@ func TestTheInvitePageUsesTheSharedTemplate(t *testing.T) {
 	page := InvitePage(string(template), "Lake <side>", "abc123", base, "K7Q29M")
 	for _, want := range []string{
 		`<meta property="og:title" content="Join a watch party">`,
-		`content="Open in Moonfin to join. Room code K7Q 29M."`,
+		`content="Open in Media M8 to join. Room code K7Q 29M."`,
 		`content="https://party.example.com/Moonfin/Party/preview.png"`,
 		`moonfin://party?server=abc123&amp;code=K7Q29M&amp;address=https%3A%2F%2Fparty.example.com`,
 		`Lake &lt;side&gt;`,

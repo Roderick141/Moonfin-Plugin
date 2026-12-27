@@ -117,7 +117,7 @@ public class MoonfinWebController : ControllerBase
             defaultServerUrl = ResolveDefaultServerUrl(config?.WebDefaultServerUrl, runtimeBaseUrl),
             discoveryProxyUrl = ResolveDiscoveryProxyUrl(runtimeBaseUrl),
             enableWebRtcScan = config?.WebEnableWebRtcScan ?? true,
-            brandingName = "Moonfin",
+            brandingName = "Media M8",
             pluginMode = true,
             forcedServerUrl = NormalizeConfiguredServerUrl(config?.WebForcedServerUrl)
         };
@@ -142,7 +142,7 @@ public class MoonfinWebController : ControllerBase
         if (string.IsNullOrWhiteSpace(webRoot) || !Directory.Exists(webRoot))
         {
             WarnAboutMissingWebRoot(webRoot);
-            return NotFound(new { Error = "Moonfin web root not found", Path = webRoot });
+            return NotFound(new { Error = "Media M8 web root not found", Path = webRoot });
         }
 
         var requestedPath = string.IsNullOrWhiteSpace(path) ? "index.html" : path;
@@ -189,7 +189,7 @@ public class MoonfinWebController : ControllerBase
         var indexPath = Path.Combine(webRoot, "index.html");
         if (!System.IO.File.Exists(indexPath))
         {
-            return NotFound(new { Error = "Moonfin web entrypoint missing", Path = indexPath });
+            return NotFound(new { Error = "Media M8 web entrypoint missing", Path = indexPath });
         }
 
         return ServeIndexHtml(indexPath);

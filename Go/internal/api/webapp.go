@@ -78,7 +78,7 @@ func addSlash(w http.ResponseWriter, location string) {
 func (s *Server) serveWebIndex(w http.ResponseWriter, r *http.Request) {
 	page, err := fs.ReadFile(s.web, "index.html")
 	if err != nil {
-		writeError(w, http.StatusNotFound, "This build of Moonbase doesn't include Moonfin Web.")
+		writeError(w, http.StatusNotFound, "This build of Moonbase doesn't include Media M8 Web.")
 		return
 	}
 	page = bytes.Replace(page, []byte(`<base href="/Moonfin/Web/">`), []byte(webBase), 1)
@@ -106,7 +106,7 @@ func (s *Server) handleWebConfig(w http.ResponseWriter, r *http.Request) {
 		"defaultServerUrl": cmp.Or(cfg.WebDefaultServerURL, s.webServer),
 		"forcedServerUrl":  forced,
 		"enableWebRtcScan": cfg.WebRtcScan,
-		"brandingName":     "Moonfin",
+		"brandingName":     "Media M8",
 		"pluginMode":       s.webPluginMode,
 	})
 }

@@ -154,7 +154,7 @@ namespace Emby.Plugins.Moonfin
 
         public override string Name => "Moonbase";
 
-        public override string Description => "Moonfin brings a modern TV-style UI to Emby. Features include: custom navbar, media bar with featured content, Seerr integration, and cross-device settings synchronization.";
+        public override string Description => "Media M8 brings a modern TV-style UI to Emby. Features include: custom navbar, media bar with featured content, Seerr integration, and cross-device settings synchronization.";
 
         public override Guid Id => new Guid("9a1b2c3d-4e5f-6789-abcd-ef0123456789");
 
@@ -324,7 +324,7 @@ namespace Emby.Plugins.Moonfin
                         result.Status == ProvisioningStatus.ForeignWebhookPresent ||
                         result.Status == ProvisioningStatus.Failed;
 
-                    var message = "Moonfin webhook provisioning at startup: " + result.Status + ". " + result.Message;
+                    var message = "Media M8 webhook provisioning at startup: " + result.Status + ". " + result.Message;
                     if (needsAttention)
                         _logger.Info(message);
                     else

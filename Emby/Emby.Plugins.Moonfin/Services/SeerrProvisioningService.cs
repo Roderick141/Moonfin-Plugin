@@ -239,7 +239,7 @@ namespace Emby.Plugins.Moonfin.Services
                     return sawExpiredSession
                         ? new ProvisioningResult(ProvisioningStatus.AdminSessionExpired,
                             "The stored Seerr admin session is no longer valid, which is what a reinstalled or " +
-                            "reconfigured Seerr leaves behind. Sign in to Seerr again from Moonfin and the webhook " +
+                            "reconfigured Seerr leaves behind. Sign in to Seerr again from Media M8 and the webhook " +
                             "registers itself.")
                         : new ProvisioningResult(ProvisioningStatus.NoAdminSession,
                             "No admin Seerr session available yet. Configure the webhook manually or sign in as a Seerr admin.");
@@ -291,9 +291,9 @@ namespace Emby.Plugins.Moonfin.Services
                 if (!string.IsNullOrEmpty(existingUrl) && !isOurs)
                 {
                     _logger.Warn("Seerr already has a different webhook configured (" + existingUrl
-                        + "); not overwriting. Configure Moonfin's webhook manually (see the WebhookInfo endpoint).");
+                        + "); not overwriting. Configure Media M8's webhook manually (see the WebhookInfo endpoint).");
                     return new ProvisioningResult(ProvisioningStatus.ForeignWebhookPresent,
-                        "A different webhook is already configured in Seerr. Configure Moonfin's manually.");
+                        "A different webhook is already configured in Seerr. Configure Media M8's manually.");
                 }
 
                 // Idempotent: same url, enabled, our bits already set, same payload.

@@ -152,7 +152,7 @@ const AR_PRESETS={
   // The four built-in bars, as trees with their look. Moonfin puts things differently on phones, so it has a phone tree too.
   // They match the looks_*.theme.json theme fixtures.
   mediaBar:{
-    moonfin:{label:'Moonfin',
+    moonfin:{label:'Media M8',
       tree:{type:'overlay',look:'moonfin',children:['backdrop',{block:'dots',align:'bottom'},{type:'column',children:['logo','release']},
         {type:'column',align:'bottom',surface:'card',children:['info','ratings','overview']},'arrows']},
       phone:{type:'overlay',look:'moonfin',children:['backdrop',{block:'dots',align:'bottom'},
@@ -700,7 +700,7 @@ function arWireHtml(){
     const edge=side=>`<button type="button" class="wf-edge ${side}" data-k="edge-${side}" onclick="arPickBlock('arrows')" aria-label="Arrows, drawn at the edges">${arIcon('arrows',18)}</button>`;
     const edges=!placed.has('arrows')&&arLeftOut('arrows')==='edges'?edge('start')+edge('end'):'';
     return `<div class="wf-page wf-bar"><div class="wf-barbox" style="height:calc(var(--fh) * ${h})">${body}${edges}
-      ${typeof tree.height==='number'?'':'<span class="wf-note">Moonfin style height</span>'}</div>${tray}${arHomeRows()}</div>`;
+      ${typeof tree.height==='number'?'':'<span class="wf-note">Media M8 style height</span>'}</div>${tray}${arHomeRows()}</div>`;
   }
   const backed=!placed.has('backdrop');
   const backNote=backed?'<span class="wf-note top">Backdrop: drawn behind the whole page</span>':'';
@@ -1043,7 +1043,7 @@ function arInspectorHtml(){
       ${off?`<p class="muted">On ${esc(scope==='global'?'every device without its own pick':arScopeName())}, Home starts with its rows. Viewers can still turn the bar back on under Settings &gt; Media Bar Style, and their choice wins.</p>`:''}
       ${!off&&arIsBox(tree)?`<div class="field"><span class="lbl" id="arBarHt">Bar height</span>
         <div class="inline"><input type="range" min="0.2" max="1" step="0.05" value="${h==null?arBarDefault():h}" aria-labelledby="arBarHt" data-k="bar-h"
-          oninput="arOnSlide('','height',this,false)" onchange="arOnSlide('','height',this,true)"><output>${h==null?(arLookName(tree)?`${arLookName(tree)}'s own height`:`Moonfin style, ${Math.round(arBarDefault()*100)}% of the screen${scope==='global'?', 55% on a phone':''}`):Math.round(h*100)+'% of the screen'}</output>
+          oninput="arOnSlide('','height',this,false)" onchange="arOnSlide('','height',this,true)"><output>${h==null?(arLookName(tree)?`${arLookName(tree)}'s own height`:`Media M8 style, ${Math.round(arBarDefault()*100)}% of the screen${scope==='global'?', 55% on a phone':''}`):Math.round(h*100)+'% of the screen'}</output>
           ${h==null?'':'<button type="button" class="linkbtn" data-k="bar-h-reset" onclick="arSetOpt(\'\',\'height\',undefined)">Reset</button>'}</div></div>`:''}
       ${!off&&scope!=='mobile'?arPeekHtml(scope):''}
       ${!off&&arIsBox(tree)?arLookHtml(tree):''}
@@ -1060,7 +1060,7 @@ function arLookHtml(tree){
   return arChips('Look',tree.look||'none',[['none','Its own'],...AR_LOOKS],v=>`arSetOpt('','look',${v==='none'?'undefined':arArg(v)})`,'look')
     +(name?`<p class="muted" data-k="look-note">Each piece draws the way ${esc(name)}'s bar draws it, in that bar's places and spacing, and Home sizes the bar like ${esc(name)}. A piece ${esc(name)} doesn't have draws as it does without a look.</p>`:'');
 }
-const AR_LOOKS=[['moonfin','Moonfin'],['makd','MakD'],['aya','Aya'],['banner','Banner']];
+const AR_LOOKS=[['moonfin','Media M8'],['makd','MakD'],['aya','Aya'],['banner','Banner']];
 
 // A layout pick's key and value under its switch: the scope's own, Global's, or not set.
 function arPickLine(key,scope){

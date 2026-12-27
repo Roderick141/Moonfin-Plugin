@@ -148,7 +148,7 @@ function arrangeLiveChanged(){
   }
   if(PV.ready&&PV.scene!==scene){
     if(PV.ready.scenes.includes(scene)) pickScene(scene);
-    else PV.error={code:'unknown-scene',message:`This copy of Moonfin Web can't show ${sceneLabel(scene)} in the preview.`};
+    else PV.error={code:'unknown-scene',message:`This copy of Media M8 Web can't show ${sceneLabel(scene)} in the preview.`};
   } else PV.scene=scene;
   renderPreviewChrome();
 }
@@ -323,12 +323,12 @@ function fitPreview(){
   renderOutlines();
 }
 
-const OPEN_ELSEWHERE='Open it from your Moonfin server at /Moonfin/Web/theme/ or at moonfin.io/theme/. You can still edit and export here.';
+const OPEN_ELSEWHERE='Open it from your Media M8 server at /Moonfin/Web/theme/ or at moonfin.io/theme/. You can still edit and export here.';
 const STAGE_MESSAGES={
-  loading:['Loading Moonfin Web','The real app is starting up in preview mode.'],
-  file:['The live preview needs Moonfin Web',`The editor was opened from a file, so there's no app next to it. ${OPEN_ELSEWHERE}`],
-  missing:['The live preview needs Moonfin Web',`There's no Moonfin Web app next to this editor. ${OPEN_ELSEWHERE}`],
-  silent:['Moonfin Web didn\'t answer yet','It may still be loading over a slow connection, and the preview shows here once it\'s ready. If it never does, the live preview needs Moonfin Web 3.2 or newer next to the editor.'],
+  loading:['Loading Media M8 Web','The real app is starting up in preview mode.'],
+  file:['The live preview needs Media M8 Web',`The editor was opened from a file, so there's no app next to it. ${OPEN_ELSEWHERE}`],
+  missing:['The live preview needs Media M8 Web',`There's no Media M8 Web app next to this editor. ${OPEN_ELSEWHERE}`],
+  silent:['Media M8 Web didn\'t answer yet','It may still be loading over a slow connection, and the preview shows here once it\'s ready. If it never does, the live preview needs Media M8 Web 3.2 or newer next to the editor.'],
 };
 
 function renderPreviewChrome(){
@@ -354,7 +354,7 @@ function renderPreviewChrome(){
   document.getElementById('sourceSeg').innerHTML=[['sample','Sample library'],['library','My library']].map(([s,l])=>
     `<button type="button" aria-pressed="${s===curSource}" onclick="pickSource('${s}')"${live?'':' disabled'}>${l}</button>`).join('');
   const note=document.getElementById('sourceNote');
-  note.textContent=ready&&PV.source==='library'&&PV.ready.source==='sample'?'Not signed in to Moonfin Web in this browser, so this is the sample library.':'';
+  note.textContent=ready&&PV.source==='library'&&PV.ready.source==='sample'?'Not signed in to Media M8 Web in this browser, so this is the sample library.':'';
   document.getElementById('licenseLine').textContent=ready&&PV.ready.source==='sample'?PV.ready.licenseLine:'';
   renderTryPanel();
   fitPreview();
