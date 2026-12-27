@@ -196,7 +196,7 @@ namespace Emby.Plugins.Moonfin.Api
 
             if (string.IsNullOrWhiteSpace(apiKey))
             {
-                return Json(new { error = "No MDBList API key configured. Add your key in Moonfin Settings, or ask your server admin to set a server-wide key." });
+                return Json(new { error = "No MDBList API key configured. Add your key in Media M8 Settings, or ask your server admin to set a server-wide key." });
             }
 
             var snapshot = Volatile.Read(ref _watchingNowCache);

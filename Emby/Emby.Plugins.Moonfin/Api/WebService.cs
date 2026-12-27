@@ -88,7 +88,7 @@ namespace Emby.Plugins.Moonfin.Api
                 defaultServerUrl = NormalizeConfiguredServerUrl(config?.WebDefaultServerUrl) ?? runtimeBaseUrl,
                 discoveryProxyUrl = $"{runtimeBaseUrl}/Moonfin/Discovery/",
                 enableWebRtcScan = config?.WebEnableWebRtcScan ?? true,
-                brandingName = "Moonfin",
+                brandingName = "Media M8",
                 pluginMode = true,
                 forcedServerUrl = NormalizeConfiguredServerUrl(config?.WebForcedServerUrl)
             };
@@ -106,7 +106,7 @@ namespace Emby.Plugins.Moonfin.Api
             if (string.IsNullOrWhiteSpace(webRoot) || !Directory.Exists(webRoot))
             {
                 Request.Response.StatusCode = 404;
-                return new { error = "Moonfin web root not found" };
+                return new { error = "Media M8 web root not found" };
             }
 
             var requestedPath = string.IsNullOrWhiteSpace(request.Path) ? "index.html" : request.Path;

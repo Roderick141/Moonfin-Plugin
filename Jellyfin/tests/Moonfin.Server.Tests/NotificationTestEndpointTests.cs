@@ -66,7 +66,7 @@ public sealed class NotificationTestEndpointTests
 
         Assert.True(channel.Reader.TryRead(out var eventJson));
         using var evt = JsonDocument.Parse(eventJson!);
-        Assert.Equal("Moonfin Push Test", evt.RootElement.GetProperty("title").GetString());
+        Assert.Equal("Media M8 Push Test", evt.RootElement.GetProperty("title").GetString());
         Assert.Equal("", evt.RootElement.GetProperty("route").GetString());
         Assert.Equal("test", evt.RootElement.GetProperty("category").GetString());
     }

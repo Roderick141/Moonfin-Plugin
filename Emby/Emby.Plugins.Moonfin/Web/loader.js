@@ -173,12 +173,12 @@
     btn.type = "button";
     btn.className =
       "headerButton headerButtonRight headerMoonfinButton MuiButtonBase-root MuiIconButton-root MuiIconButton-colorInherit MuiIconButton-sizeLarge";
-    btn.title = "Open Moonfin";
-    btn.setAttribute("aria-label", "Open Moonfin");
+    btn.title = "Open Media M8";
+    btn.setAttribute("aria-label", "Open Media M8");
     btn.innerHTML =
       '<img src="' +
       moonfinBase +
-      '/Assets/icon.png" style="width:24px;height:24px;border-radius:4px;vertical-align:middle;display:block" alt="Moonfin">';
+      '/Assets/icon.png" style="width:24px;height:24px;border-radius:4px;vertical-align:middle;display:block" alt="Media M8">';
     btn.addEventListener("click", function (e) {
       e.preventDefault();
       e.stopPropagation();

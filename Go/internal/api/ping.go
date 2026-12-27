@@ -70,7 +70,7 @@ func (s *Server) handleHome(w http.ResponseWriter, r *http.Request) {
 	fmt.Fprintf(w, `<!doctype html><meta charset="utf-8"><title>Moonbase</title>
 <body style="font-family:system-ui;margin:2rem;max-width:40rem">
 <h1>Moonbase %s</h1>
-<p>Moonbase is installed. Sign in with a Moonfin app and it will sync this profile's settings.</p>
+<p>Moonbase is installed. Sign in with a Media M8 app and it will sync this profile's settings.</p>
 %s</body>`, html.EscapeString(s.version), webLink(s.hasWebApp()))
 }
 
@@ -89,7 +89,7 @@ func webLink(has bool) string {
 	if !has {
 		return ""
 	}
-	return `<p><a id="web" href="Moonfin/Web/">Open Moonfin Web</a></p>
+	return `<p><a id="web" href="Moonfin/Web/">Open Media M8 Web</a></p>
 <script>document.getElementById('web').href = location.pathname.replace(/\/?$/, '/') + 'Moonfin/Web/';</script>
 `
 }

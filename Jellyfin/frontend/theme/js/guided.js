@@ -1,10 +1,10 @@
 // The Colors, Looks, Styles and Review panels.
 
 // The base the theme started from. A null base theme means the start state.
-const GUIDE={base:{name:'Moonfin',theme:null}};
+const GUIDE={base:{name:'Media M8',theme:null}};
 
 const BUILT_IN_BASES=[
-  {file:'moonfin',name:'Moonfin'},
+  {file:'moonfin',name:'Media M8'},
   {file:'neon_pulse',name:'Neon Pulse'},
   {file:'glass',name:'Glass'},
   {file:'8bit_hero',name:'8-bit Hero'},
@@ -80,7 +80,7 @@ function guideState(){
 // These set the base without drawing it, so they go before loadFromObj(), which draws the panels.
 function setGuideState(g){
   const ok=g&&typeof g==='object'&&g.base&&typeof g.base.name==='string';
-  GUIDE.base=ok?{name:g.base.name,theme:isObj(g.base.theme)?g.base.theme:null}:{name:'Moonfin',theme:null};
+  GUIDE.base=ok?{name:g.base.name,theme:isObj(g.base.theme)?g.base.theme:null}:{name:'Media M8',theme:null};
 }
 function setBase(name,theme){
   GUIDE.base={name:String(name||'Imported theme'),theme:clone(theme)};
@@ -329,7 +329,7 @@ function checksHtml(ws,errs){
   return [
     low?['warn',`${low} of ${CONTRAST_PAIRS.length} contrast pairs are too low`]:['ok',`Contrast passes, ${CONTRAST_PAIRS.length} pairs`],
     light?['warn','Background is too light']:['ok','Background is dark enough'],
-    fonts?['warn','A font isn\'t one Moonfin ships']:['ok','Fonts are ones Moonfin ships'],
+    fonts?['warn','A font isn\'t one Media M8 ships']:['ok','Fonts are ones Media M8 ships'],
     n?['err',`${n} problem${n===1?'':'s'} to fix before export`]:['ok','Ready to export'],
   ].map(([kind,text])=>`<li class="check ${kind}">${checkIcon(kind)}${esc(text)}</li>`).join('');
 }
@@ -479,7 +479,7 @@ function syncGuided(){
   });
   document.querySelectorAll('[data-font-warn]').forEach(el=>{
     const k=el.dataset.fontWarn;
-    el.innerHTML=ws.some(w=>w.path===k)?`<li>${esc(`"${ST[k]}" isn't one of the fonts Moonfin ships. Apps use their default font instead.`)}</li>`:'';
+    el.innerHTML=ws.some(w=>w.path===k)?`<li>${esc(`"${ST[k]}" isn't one of the fonts Media M8 ships. Apps use their default font instead.`)}</li>`:'';
   });
   document.querySelectorAll('[data-touch]').forEach(el=>{
     const k=el.dataset.touch;

@@ -19,8 +19,8 @@ import (
 // MDBList and TMDB routes. They take provider ids from the client and never
 // read Silo's catalog, so they port from the Jellyfin plugin as they are.
 
-const noMdblistKey = "No MDBList API key configured. Add your key in Moonfin Settings, or ask your server admin to set a server-wide key."
-const noTmdbKey = "No TMDB API key configured. Add your key in Moonfin Settings, or ask your server admin to set a server-wide key."
+const noMdblistKey = "No MDBList API key configured. Add your key in Media M8 Settings, or ask your server admin to set a server-wide key."
+const noTmdbKey = "No TMDB API key configured. Add your key in Media M8 Settings, or ask your server admin to set a server-wide key."
 
 // external holds the outbound client, base URLs (swapped in tests) and the
 // in-memory caches. Silo's instance state is too small for rating caches.

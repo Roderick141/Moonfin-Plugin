@@ -26,13 +26,13 @@ namespace Emby.Plugins.Moonfin.Services
             _logger = logManager.GetLogger("MoonfinStuckDownloads");
         }
 
-        public string Name => "Moonfin Stuck Download Check";
+        public string Name => "Media M8 Stuck Download Check";
 
         public string Key => "Moonfin.Seerr.StuckDownloads";
 
         public string Description => "Tells the requester and the admins when a Radarr or Sonarr download for a Seerr request gets stuck.";
 
-        public string Category => "Moonfin";
+        public string Category => "Media M8";
 
         public async Task Execute(CancellationToken cancellationToken, IProgress<double> progress)
         {

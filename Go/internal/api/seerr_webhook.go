@@ -657,7 +657,7 @@ func (s *Server) provisionSeerrWebhook(ctx context.Context, requestBase string, 
 	if !found {
 		if sawExpired {
 			return provisionResult{status: "AdminSessionExpired", askedSeerr: true,
-				message: "The stored Seerr admin session is no longer valid, which is what a reinstalled or reconfigured Seerr leaves behind. Sign in to Seerr again from Moonfin and the webhook registers itself."}
+				message: "The stored Seerr admin session is no longer valid, which is what a reinstalled or reconfigured Seerr leaves behind. Sign in to Seerr again from Media M8 and the webhook registers itself."}
 		}
 		return provisionResult{status: "NoAdminSession", message: noAdmin}
 	}

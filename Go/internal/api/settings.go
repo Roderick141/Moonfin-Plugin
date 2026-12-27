@@ -663,7 +663,7 @@ func (s *Server) handleCopySettings(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	if env == nil {
-		writeJSON(w, http.StatusNotFound, M{"error": "That user has no saved Moonfin settings"})
+		writeJSON(w, http.StatusNotFound, M{"error": "That user has no saved Media M8 settings"})
 		return
 	}
 	copies := map[string]M{}
@@ -820,7 +820,7 @@ func (s *Server) handleUserSettings(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	if env == nil {
-		writeJSON(w, http.StatusNotFound, M{"error": "That user has no saved Moonfin settings"})
+		writeJSON(w, http.StatusNotFound, M{"error": "That user has no saved Media M8 settings"})
 		return
 	}
 	written := []string{}
@@ -973,7 +973,7 @@ func oneEntry(index []indexEntry, target []adminTargetRef) (indexEntry, int, str
 	entries := matchingEntries(index, target)
 	switch len(entries) {
 	case 0:
-		return indexEntry{}, http.StatusNotFound, "That user has no saved Moonfin settings"
+		return indexEntry{}, http.StatusNotFound, "That user has no saved Media M8 settings"
 	case 1:
 		return entries[0], 0, ""
 	}

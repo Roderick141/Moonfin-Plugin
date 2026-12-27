@@ -31,7 +31,7 @@ namespace Emby.Plugins.Moonfin.Api
         {
             var catalog = Cache.TryGetCatalog(ReadTtl);
             if (catalog == null)
-                return Json(new { success = false, error = "No MDBList lists cached yet. Ask your server admin to set a server-wide MDBList key and run the Moonfin MDBList Official Lists Sync task.", lists = Array.Empty<object>() });
+                return Json(new { success = false, error = "No MDBList lists cached yet. Ask your server admin to set a server-wide MDBList key and run the Media M8 MDBList Official Lists Sync task.", lists = Array.Empty<object>() });
 
             return Json(new { success = true, lists = catalog });
         }
@@ -51,7 +51,7 @@ namespace Emby.Plugins.Moonfin.Api
 
             var items = Cache.TryGetItems(request.Slug!.Trim(), ReadTtl);
             if (items == null)
-                return Json(new { success = false, slug = request.Slug, error = "This list is not cached yet. It may sync on the next run of the Moonfin MDBList Official Lists Sync task.", items = Array.Empty<object>() });
+                return Json(new { success = false, slug = request.Slug, error = "This list is not cached yet. It may sync on the next run of the Media M8 MDBList Official Lists Sync task.", items = Array.Empty<object>() });
 
             if (typeFilter != null)
                 items = items.Where(i => string.Equals(i.Type, typeFilter, StringComparison.OrdinalIgnoreCase)).ToList();

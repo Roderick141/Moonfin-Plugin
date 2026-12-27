@@ -112,7 +112,7 @@ public class MdbListController : ControllerBase
             return Ok(new MdbListResponse
             {
                 Success = false,
-                Error = "No MDBList API key configured. Add your key in Moonfin Settings, or ask your server admin to set a server-wide key."
+                Error = "No MDBList API key configured. Add your key in Media M8 Settings, or ask your server admin to set a server-wide key."
             });
         }
 
@@ -287,7 +287,7 @@ public class MdbListController : ControllerBase
             return Ok(new MdbListCatalogResponse
             {
                 Success = false,
-                Error = "No MDBList lists cached yet. Ask your server admin to set a server-wide MDBList key and run the Moonfin MDBList Official Lists Sync task."
+                Error = "No MDBList lists cached yet. Ask your server admin to set a server-wide MDBList key and run the Media M8 MDBList Official Lists Sync task."
             });
         }
 
@@ -332,7 +332,7 @@ public class MdbListController : ControllerBase
             {
                 Success = false,
                 Slug = slug,
-                Error = "This list is not cached yet. It may sync on the next run of the Moonfin MDBList Official Lists Sync task."
+                Error = "This list is not cached yet. It may sync on the next run of the Media M8 MDBList Official Lists Sync task."
             });
         }
 
@@ -375,7 +375,7 @@ public class MdbListController : ControllerBase
         {
             return Ok(new MdbListWatchingNowResponse
             {
-                Error = "No MDBList API key configured. Add your key in Moonfin Settings, or ask your server admin to set a server-wide key."
+                Error = "No MDBList API key configured. Add your key in Media M8 Settings, or ask your server admin to set a server-wide key."
             });
         }
 

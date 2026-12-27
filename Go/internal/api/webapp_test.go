@@ -136,7 +136,7 @@ func TestBuildWithoutTheBundle(t *testing.T) {
 		t.Fatalf("the home page links to a web app that isn't there: %q", page)
 	}
 	with := webServer(t, nil)
-	if page := string(readAll(t, serve(context.Background(), with, userMain, "GET", "/", "", nil))); !strings.Contains(page, "Open Moonfin Web") {
+	if page := string(readAll(t, serve(context.Background(), with, userMain, "GET", "/", "", nil))); !strings.Contains(page, "Open Media M8 Web") {
 		t.Fatalf("the home page doesn't link to Moonfin Web: %q", page)
 	}
 }

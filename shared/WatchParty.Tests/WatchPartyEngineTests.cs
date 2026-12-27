@@ -972,7 +972,7 @@ public class WatchPartyEngineTests
 
         Assert.Equal("https://media.example.com/jellyfin", baseUrl);
         Assert.Contains("<meta property=\"og:title\" content=\"Join a watch party\">", page);
-        Assert.Contains("content=\"Open in Moonfin to join. Room code K7Q 29M.\"", page);
+        Assert.Contains("content=\"Open in Media M8 to join. Room code K7Q 29M.\"", page);
         Assert.Contains("content=\"https://media.example.com/jellyfin/Moonfin/Party/preview.png\"", page);
         Assert.Contains("<meta name=\"twitter:card\" content=\"summary_large_image\">", page);
         Assert.Contains("moonfin://party?server=abc123&amp;code=K7Q29M&amp;address=https%3A%2F%2Fmedia.example.com%2Fjellyfin", page);

@@ -193,7 +193,7 @@ func (s *Server) handleTestNotification(w http.ResponseWriter, r *http.Request) 
 		storageFailed(w, r, err)
 		return
 	}
-	test := userNotification{Category: catTest, Title: "Moonfin Push Test", Body: "Notifications are working properly!"}
+	test := userNotification{Category: catTest, Title: "Media M8 Push Test", Body: "Notifications are working properly!"}
 	s.notifyUser(caller.UserID, inAppEvent(test, ""))
 	outcomes := s.pushToUser(ctx, caller.UserID, pushFor(test))
 	if outcomes == nil {

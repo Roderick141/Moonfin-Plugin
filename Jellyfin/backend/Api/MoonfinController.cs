@@ -614,7 +614,7 @@ public class MoonfinController : ControllerBase
 
         if (await _settingsService.GetUserSettingsAsync(request.FromUserId) == null)
         {
-            return NotFound(new { error = "That user has no saved Moonfin settings" });
+            return NotFound(new { error = "That user has no saved Media M8 settings" });
         }
 
         var usersAffected = await _settingsService.CopySettingsAsync(request.FromUserId, targets, profiles, request.Keys, request.Replace);
@@ -686,7 +686,7 @@ public class MoonfinController : ControllerBase
         var (settings, written) = await _settingsService.SetUserSettingsAsync(request.UserId, profile, values, unset, config);
         if (settings == null)
         {
-            return NotFound(new { error = "That user has no saved Moonfin settings" });
+            return NotFound(new { error = "That user has no saved Media M8 settings" });
         }
 
         return Ok(new { success = true, profiles = written, settings });

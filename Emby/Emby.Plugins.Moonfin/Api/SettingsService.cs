@@ -483,7 +483,7 @@ namespace Emby.Plugins.Moonfin.Api
             }
 
             var (settings, written) = await Settings.SetUserSettingsAsync(userId, profile, values, unset, config).ConfigureAwait(false);
-            if (settings == null) return Json(404, new { error = "That user has no saved Moonfin settings" });
+            if (settings == null) return Json(404, new { error = "That user has no saved Media M8 settings" });
             return Json(new { success = true, profiles = written, settings });
         }
 
@@ -516,7 +516,7 @@ namespace Emby.Plugins.Moonfin.Api
                 return Json(400, new { error = "Replace copies whole profiles, so it can't take a list of settings" });
 
             if (await Settings.GetUserSettingsAsync(fromUserId).ConfigureAwait(false) == null)
-                return Json(404, new { error = "That user has no saved Moonfin settings" });
+                return Json(404, new { error = "That user has no saved Media M8 settings" });
 
             var usersAffected = await Settings.CopySettingsAsync(fromUserId, targets, profiles, body.Keys, body.Replace).ConfigureAwait(false);
             return Json(new { success = true, replace = body.Replace, usersAffected });

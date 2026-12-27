@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Moonfin</title>
+    <title>Media M8</title>
 </head>
 <body>
     <div id="MoonfinConfigPage" data-role="page" class="page type-interior pluginConfigurationPage" data-require="emby-input,emby-button,emby-checkbox">
@@ -2170,14 +2170,14 @@
                         <div id="MoonfinRestoreConfigResult" class="fieldDescription" style="display:none; margin-top:0.6em;"></div>
                     </div>
                     <div class="sectionTitleContainer flex align-items-center">
-                        <h2 class="sectionTitle">Moonfin Settings</h2>
+                        <h2 class="sectionTitle">Media M8 Settings</h2>
                     </div>
 
                     <div class="moonfinAdminShell">
-                    <nav class="moonfinAdminNav" aria-label="Moonfin settings categories">
+                    <nav class="moonfinAdminNav" aria-label="Media M8 settings categories">
                         <div class="moonfinNavBrand">
-                            <img id="MoonfinBrandLogo" class="moonfinNavLogo" alt="Moonfin" />
-                            <span class="moonfinNavBrandText">Moonfin</span>
+                            <img id="MoonfinBrandLogo" class="moonfinNavLogo" alt="Media M8" />
+                            <span class="moonfinNavBrandText">Media M8</span>
                         </div>
                         <button type="button" class="moonfinNavItem is-active" data-tab="defaults">
                             <span class="material-icons moonfinNavIcon" aria-hidden="true">tune</span>
@@ -2185,7 +2185,7 @@
                         </button>
                         <button type="button" class="moonfinNavItem" data-tab="webClient">
                             <span class="material-icons moonfinNavIcon" aria-hidden="true">language</span>
-                            <span class="moonfinNavText"><span class="moonfinNavLabel">Web Client</span><span class="moonfinNavSub">Moonfin in the browser</span></span>
+                            <span class="moonfinNavText"><span class="moonfinNavLabel">Web Client</span><span class="moonfinNavSub">Media M8 in the browser</span></span>
                         </button>
                         <button type="button" class="moonfinNavItem" data-tab="integrations">
                             <span class="material-icons moonfinNavIcon" aria-hidden="true">extension</span>
@@ -2249,7 +2249,7 @@
                     <section class="moonfinTabPanel" data-tab="webClient">
                     <div class="moonfinPageHead">
                         <h3 class="moonfinPageTitle">Web Client</h3>
-                        <p class="moonfinPageLead">How Moonfin in the browser finds and connects to this server.</p>
+                        <p class="moonfinPageLead">How Media M8 in the browser finds and connects to this server.</p>
                     </div>
 
                     <div class="verticalSection">
@@ -2268,7 +2268,7 @@
                             <label class="inputLabel inputLabelUnfocused" for="WebDefaultServerUrl">Default Server URL (Optional)</label>
                             <input type="url" id="WebDefaultServerUrl" is="emby-input" placeholder="https://jellyfin.example.com" />
                             <div class="fieldDescription">
-                                Pre-fills the Add Server dialog in Moonfin web.
+                                Pre-fills the Add Server dialog in Media M8 web.
                                 Leave empty to auto-fill from the current Jellyfin origin.
                                 Use the Jellyfin base URL (for example, <code>http://192.168.1.10:8096</code>), not <code>/web</code>.
                             </div>
@@ -2277,7 +2277,7 @@
                             <label class="inputLabel inputLabelUnfocused" for="WebForcedServerUrl">Forced Server URL (Optional)</label>
                             <input type="url" id="WebForcedServerUrl" is="emby-input" placeholder="https://jellyfin.example.com" />
                             <div class="fieldDescription">
-                                Forces Moonfin web to auto-connect to this URL on load.
+                                Forces Media M8 web to auto-connect to this URL on load.
                                 Leave empty to use plugin-mode auto-connect behavior.
                                 Use the Jellyfin base URL and do not include a <code>/web</code> suffix.
                             </div>
@@ -2288,7 +2288,7 @@
                                 <span>Enable WebRTC Private Subnet Scan</span>
                             </label>
                             <div class="fieldDescription">
-                                Allows Moonfin web to scan private LAN ranges via WebRTC hints.
+                                Allows Media M8 web to scan private LAN ranges via WebRTC hints.
                                 Disable if your browser environment blocks or restricts WebRTC.
                             </div>
                         </div>
@@ -2303,7 +2303,7 @@
                                 <span>Enable Seerr</span>
                             </label>
                             <div class="fieldDescription">
-                                Enable Seerr integration for all users. Moonfin handles authentication through a server-side proxy so users can sign in once and stay authenticated across clients.
+                                Enable Seerr integration for all users. Media M8 handles authentication through a server-side proxy so users can sign in once and stay authenticated across clients.
                             </div>
                         </div>
                         <div class="inputContainer">
@@ -2353,9 +2353,9 @@
                             </div>
                         </div>
                         <div style="background-color: rgba(0, 164, 220, 0.1); border: 1px solid rgba(0, 164, 220, 0.3); border-radius: 10px; padding: 1em 1.5em; margin: 1em 0;">
-                            <strong>SSO Proxy:</strong> When Seerr is enabled, Moonfin provides single sign-on.
+                            <strong>SSO Proxy:</strong> When Seerr is enabled, Media M8 provides single sign-on.
                             Users authenticate once with their Jellyfin credentials, and the session is stored server-side.
-                            All Moonfin clients access Seerr API through <code>/Moonfin/Seerr/Api/</code>
+                            All Media M8 clients access Seerr API through <code>/Moonfin/Seerr/Api/</code>
                             without re-authenticating.
                         </div>
                     </div>
@@ -2406,7 +2406,7 @@
                                 <span>Notify when a request gets stuck</span>
                             </label>
                             <div class="fieldDescription">
-                                Every 15 minutes, Moonfin checks the Radarr and Sonarr set up in Seerr. When a download is import
+                                Every 15 minutes, Media M8 checks the Radarr and Sonarr set up in Seerr. When a download is import
                                 blocked, has failed, or has stalled, the person who requested it and every Jellyfin admin get one
                                 notification. Needs Seerr turned on above and an admin signed in to Seerr.
                             </div>
@@ -2426,7 +2426,7 @@
                             <div class="fieldDescription">
                                 Provide a server-wide <a href="https://mdblist.com/preferences/" target="_blank">MDBList API key</a>
                                 that all users can use for ratings (IMDb, Rotten Tomatoes, Metacritic, etc.).
-                                Users who set their own key in their Moonfin client settings will use that instead.
+                                Users who set their own key in their Media M8 client settings will use that instead.
                             </div>
                         </div>
                         <div class="inputContainer">
@@ -2466,13 +2466,13 @@
                         <div class="checkboxContainer">
                             <label>
                                 <input type="checkbox" id="RecommendationsProviderEnabled" is="emby-checkbox" />
-                                <span>Use Moonfin Recommends for similar items (Jellyfin 12+)</span>
+                                <span>Use Media M8 Recommends for similar items (Jellyfin 12+)</span>
                             </label>
                             <div class="fieldDescription">
-                                Registers Moonfin's scoring with Jellyfin's similar items pipeline, so every client
-                                on this server gets Moonfin recommendations, including the stock web client.
-                                Jellyfin's own providers only fill slots Moonfin leaves empty. Turn this off to hand
-                                similar items back to the server. Moonfin clients keep working either way.
+                                Registers Media M8's scoring with Jellyfin's similar items pipeline, so every client
+                                on this server gets Media M8 recommendations, including the stock web client.
+                                Jellyfin's own providers only fill slots Media M8 leaves empty. Turn this off to hand
+                                similar items back to the server. Media M8 clients keep working either way.
                             </div>
                         </div>
                     </div>
@@ -2507,7 +2507,7 @@
                                 Provide a server-wide <a href="https://www.themoviedb.org/settings/api" target="_blank">TMDB API key</a>
                                 that all users can use for episode ratings, the seasonal Home row's suggestions, and the
                                 parental ratings of titles in the IMDb, TMDB and MDBList rows.
-                                Users who set their own key in their Moonfin client settings will use that instead.
+                                Users who set their own key in their Media M8 client settings will use that instead.
                                 Supports both v3 API keys and v4 Bearer tokens.
                             </div>
                             <div class="moonfinTest">
@@ -2527,7 +2527,7 @@
                                 <span>Enable retro games</span>
                             </label>
                             <div class="fieldDescription">
-                                Lets Moonfin clients browse and play ROMs from a "Mixed Content" library using
+                                Lets Media M8 clients browse and play ROMs from a "Mixed Content" library using
                                 <a href="https://github.com/EmulatorJS/EmulatorJS" target="_blank">EmulatorJS</a>.
                                 Organize ROMs as <code>System/&lt;game&gt;/rom.ext</code> with any BIOS files at the
                                 top of each system folder. No setup is needed for the emulator itself: cores stream
@@ -2616,9 +2616,9 @@
                                 <span>Isolate the web app for PSP games</span>
                             </label>
                             <div class="fieldDescription">
-                                PSP games need cross-origin isolation to start in Moonfin Web, and the player only gets
+                                PSP games need cross-origin isolation to start in Media M8 Web, and the player only gets
                                 it when the whole app is isolated. Turn this on if PSP games stop with an error, then
-                                reload Moonfin Web. Once it's on, anything cross-origin you've added to the web client
+                                reload Media M8 Web. Once it's on, anything cross-origin you've added to the web client
                                 has to allow isolation too.
                             </div>
                         </div>
@@ -2634,7 +2634,7 @@
                                 <span>Track who records each Live TV recording (My Recordings)</span>
                             </label>
                             <div class="fieldDescription">
-                                Remembers which users scheduled each recording, so Moonfin can show a My Recordings list and who else records a show.
+                                Remembers which users scheduled each recording, so Media M8 can show a My Recordings list and who else records a show.
                             </div>
                         </div>
                         <div class="checkboxContainer checkboxContainer-withDescription">
@@ -2643,7 +2643,7 @@
                                 <span>Detect incomplete recordings</span>
                             </label>
                             <div class="fieldDescription">
-                                Watches recordings as they run and tags the ones that come out short, so Moonfin can show them as Incomplete.
+                                Watches recordings as they run and tags the ones that come out short, so Media M8 can show them as Incomplete.
                             </div>
                         </div>
                         <div class="checkboxContainer checkboxContainer-withDescription">
@@ -2682,9 +2682,9 @@
                                 <span>Enable smart search</span>
                             </label>
                             <div class="fieldDescription">
-                                Lets Moonfin apps search with plain sentences like "90s movie about a kid pulled into a board game" or "electronic music duo from the 90s".
+                                Lets Media M8 apps search with plain sentences like "90s movie about a kid pulled into a board game" or "electronic music duo from the 90s".
                                 Searches run on this server's CPU with a small model, so what people type never leaves the server. Turning it on downloads the model
-                                and indexes movies, shows, people, music and books with the Moonfin Smart Search Index task, which starts on its own with the first search.
+                                and indexes movies, shows, people, music and books with the Media M8 Smart Search Index task, which starts on its own with the first search.
                                 With the TMDB key on the Integrations tab it also indexes the most popular TMDB titles, so titles you don't have show up as Seerr suggestions.
                                 The first run takes 15 to 30 minutes on a desktop CPU and an hour or more on a Raspberry Pi, using half the cores. After that only changes are indexed. See the Smart Search page in the wiki.
                             </div>
@@ -2707,7 +2707,7 @@
                                 <span>Include TV episodes</span>
                             </label>
                             <div class="fieldDescription">
-                                Finds single episodes by their plot, like "the episode where Homer becomes a bodyguard". Big TV libraries make the build much longer and the index larger. Takes effect the next time the Moonfin Smart Search Index task runs.
+                                Finds single episodes by their plot, like "the episode where Homer becomes a bodyguard". Big TV libraries make the build much longer and the index larger. Takes effect the next time the Media M8 Smart Search Index task runs.
                             </div>
                         </div>
                     </div>
@@ -2720,7 +2720,7 @@
                                 <input type="checkbox" id="EnableSettingsSync" is="emby-checkbox" />
                                 <span><span class="moonfinSyncLines">
                                     <span class="moonfinSyncTitle">Moonbase Sync</span>
-                                    <span class="moonfinSyncState"><span class="moonfinSyncDot" aria-hidden="true"></span><span class="moonfinSyncOnText">On for every user on this server</span><span class="moonfinSyncOffText">Off, so Moonfin apps keep their settings on each device</span></span>
+                                    <span class="moonfinSyncState"><span class="moonfinSyncDot" aria-hidden="true"></span><span class="moonfinSyncOnText">On for every user on this server</span><span class="moonfinSyncOffText">Off, so Media M8 apps keep their settings on each device</span></span>
                                 </span></span>
                             </label>
                         </div>
@@ -2731,15 +2731,15 @@
                                 <span class="moonfinChip">MDBList ratings</span>
                                 <span class="moonfinChip">TMDB ratings</span>
                             </div>
-                            <div class="fieldDescription">Moonfin apps treat the plugin as missing while sync is off, so these stop working too.</div>
+                            <div class="fieldDescription">Media M8 apps treat the plugin as missing while sync is off, so these stop working too.</div>
                         </div>
                     </div>
 
                     <div class="verticalSection">
                         <h3 class="sectionTitle">Default User Settings</h3>
                         <div class="fieldDescription moonfinDefaultsOnly" style="margin-bottom: 1em;">
-                            Configure default Moonfin settings for all users. New users and users who haven't customized
-                            a setting will see these values. Users can always override defaults in their own Moonfin settings panel.
+                            Configure default Media M8 settings for all users. New users and users who haven't customized
+                            a setting will see these values. Users can always override defaults in their own Media M8 settings panel.
                         </div>
 
                         <div class="moonfinDefaultsOnly" style="background-color: rgba(0, 164, 220, 0.1); border: 1px solid rgba(0, 164, 220, 0.3); border-radius: 10px; padding: 0.8em 1.2em; margin-bottom: 1.2em; font-size: 0.9em;">
@@ -2971,7 +2971,7 @@
                                     <option value="glass">Glass</option>
                                     <option value="docked">Docked</option>
                                 </select>
-                                <div class="fieldDescription">Native uses the TV's own keyboard, the others are Moonfin's on-screen keyboard. Keep Not set to let users choose.</div>
+                                <div class="fieldDescription">Native uses the TV's own keyboard, the others are Media M8's on-screen keyboard. Keep Not set to let users choose.</div>
                             </div>
                             <div class="inputContainer">
                                 <label class="inputLabel inputLabelUnfocused" for="DefaultUpdateNotificationsEnabled">Update Notifications</label>
@@ -3010,7 +3010,7 @@
                                     <option value="darkGreen">Dark Green</option>
                                     <option value="slate">Slate</option>
                                     <option value="indigo">Indigo</option>
-                                    <option value="moonfinCyan">Moonfin Cyan</option>
+                                    <option value="moonfinCyan">Media M8 Cyan</option>
                                     <option value="neonPulseMagenta">Neon Pulse Magenta</option>
                                 </select>
                             </div>
@@ -3205,7 +3205,7 @@
                                 <label class="inputLabel inputLabelUnfocused" for="DefaultVisualTheme">App Theme</label>
                                 <select id="DefaultVisualTheme" is="emby-select">
                                     <option value="">Not set (user decides)</option>
-                                    <option value="moonfin">Moonfin</option>
+                                    <option value="moonfin">Media M8</option>
                                     <option value="neonPulse">Neon Pulse</option>
                                     <option value="glass">Glass</option>
                                     <option value="eightbitHero">8-bit Hero</option>
@@ -3229,7 +3229,7 @@
                                     <option value="darkGreen">Dark Green</option>
                                     <option value="slate">Slate</option>
                                     <option value="indigo">Indigo</option>
-                                    <option value="moonfinCyan">Moonfin Cyan</option>
+                                    <option value="moonfinCyan">Media M8 Cyan</option>
                                     <option value="neonPulseMagenta">Neon Pulse Magenta</option>
                                     <option value="eightBitGold">8-bit Gold</option>
                                 </select>
@@ -3353,11 +3353,11 @@
                                 <select id="DefaultLoadingAnimationImage" is="emby-select">
                                     <option value="">Not set (user decides)</option>
                                     <option value="none">None</option>
-                                    <option value="moonfinLogo">Moonfin Logo</option>
+                                    <option value="moonfinLogo">Media M8 Logo</option>
                                     <option value="spinner">Spinner</option>
                                     <option value="runner">Runner</option>
                                     <option value="moonPhases">Moon Phases</option>
-                                    <option value="moonfinPhases">Moonfin Phases</option>
+                                    <option value="moonfinPhases">Media M8 Phases</option>
                                     <option value="neonfinPhases">Neonfin Phases</option>
                                 </select>
                             </div>
@@ -3478,7 +3478,7 @@
                                     <option value="">Not set (user decides)</option>
                                     <option value="library">Library Art</option>
                                     <option value="black">Black</option>
-                                    <option value="moonfin">Moonfin</option>
+                                    <option value="moonfin">Media M8</option>
                                     <option value="calm">Calm</option>
                                     <option value="neonPulse">Neon Pulse</option>
                                     <option value="aurora">Aurora</option>
@@ -3489,7 +3489,7 @@
                                 <select id="DefaultScreensaverComponent" is="emby-select">
                                     <option value="">Not set (user decides)</option>
                                     <option value="none">None</option>
-                                    <option value="moonfinLogo">Moonfin Logo</option>
+                                    <option value="moonfinLogo">Media M8 Logo</option>
                                     <option value="clock">Clock</option>
                                     <option value="runner">Runner</option>
                                 </select>
@@ -3991,7 +3991,7 @@
                                 <label class="inputLabel inputLabelUnfocused" for="DefaultMediaBarMode">Media Bar Style</label>
                                 <select id="DefaultMediaBarMode" is="emby-select">
                                     <option value="">Not set (user decides)</option>
-                                    <option value="moonfin">Moonfin</option>
+                                    <option value="moonfin">Media M8</option>
                                     <option value="makd">MakD</option>
                                     <option value="bookshelf">Bookshelf</option>
                                     <option value="gallery">Gallery</option>
@@ -4170,7 +4170,7 @@
                                     <option value="darkGreen">Dark Green</option>
                                     <option value="slate">Slate</option>
                                     <option value="indigo">Indigo</option>
-                                    <option value="moonfinCyan">Moonfin Cyan</option>
+                                    <option value="moonfinCyan">Media M8 Cyan</option>
                                     <option value="neonPulseMagenta">Neon Pulse Magenta</option>
                                 </select>
                             </div>
@@ -4228,7 +4228,7 @@
                                     <option value="true">Yes</option>
                                     <option value="false">No</option>
                                 </select>
-                                <div class="fieldDescription">Enable MDBList ratings on the media bar by default (requires server-wide or user API key). Only the Moonfin, MakD, Gallery and Banner styles show ratings.</div>
+                                <div class="fieldDescription">Enable MDBList ratings on the media bar by default (requires server-wide or user API key). Only the Media M8, MakD, Gallery and Banner styles show ratings.</div>
                             </div>
                             <div class="inputContainer">
                                 <label class="inputLabel inputLabelUnfocused">Media Bar Rating Sources &amp; Order</label>
@@ -4628,7 +4628,7 @@
                                     <option value="false">No</option>
                                 </select>
                                 <div class="fieldDescription">
-                                    By default, Moonfin uses book items' metadata to determine series information. Enabling this will use the folders the books sit in as series instead. Check your book library's folder structure and metadata before setting this. 
+                                    By default, Media M8 uses book items' metadata to determine series information. Enabling this will use the folders the books sit in as series instead. Check your book library's folder structure and metadata before setting this. 
                                 </div>
                             </div>
                             <h4 class="moonfinDefaultsOnly" style="margin: 1.5em 0 0.5em; font-size: 0.95em; color: #00a4dc;">Library Visibility</h4>
@@ -5039,7 +5039,7 @@
                                     <option value="true">Yes</option>
                                     <option value="false">No</option>
                                 </select>
-                                <div class="fieldDescription">Play trailers in the system browser or YouTube app instead of inside Moonfin.</div>
+                                <div class="fieldDescription">Play trailers in the system browser or YouTube app instead of inside Media M8.</div>
                             </div>
                             <div class="inputContainer">
                                 <label class="inputLabel inputLabelUnfocused" for="DefaultHideDetailsMediaDescription">Hide Description (Legacy)</label>
@@ -5112,7 +5112,7 @@
                                 <label class="inputLabel inputLabelUnfocused" for="DefaultRecommendationSystemSource">Recommendation System</label>
                                 <select id="DefaultRecommendationSystemSource" is="emby-select">
                                     <option value="">Not set (user decides)</option>
-                                    <option value="local">Moonfin</option>
+                                    <option value="local">Media M8</option>
                                     <option value="server">Server</option>
                                     <option value="online">TMDB</option>
                                     <option value="hybrid">Hybrid</option>
@@ -6176,7 +6176,7 @@
                     <div class="verticalSection">
                         <h3 class="sectionTitle">Uploaded Themes</h3>
                         <div class="fieldDescription" style="margin-bottom: 0.8em;">
-                            Upload theme editor JSON exports so Moonfin clients can download and apply them.
+                            Upload theme editor JSON exports so Media M8 clients can download and apply them.
                             Uploaded themes are synced to Mobile-Desktop, tvOS, Smart-TV, and Roku through plugin sync.
                         </div>
                         <div style="background-color: rgba(0, 164, 220, 0.1); border: 1px solid rgba(0, 164, 220, 0.3); border-radius: 10px; padding: 0.8em 1.2em; margin-bottom: 1em; font-size: 0.9em;">
@@ -6215,7 +6215,7 @@
                         <h3 class="sectionTitle">Default look</h3>
                         <p class="labelsLead">
                             Every label uses this look unless its own settings say otherwise. Labels are drawn by the
-                            Moonfin apps over movie and episode artwork; the files and the artwork are never changed.
+                            Media M8 apps over movie and episode artwork; the files and the artwork are never changed.
                         </p>
                         <div class="labelsField">
                             <span class="labelsFieldName" id="LabelsDefaultStyleName">Style</span>
@@ -6335,7 +6335,7 @@
                             </label>
                             <div class="fieldDescription">
                                 Nightly task that matches your anime against
-                                <a href="https://www.animefillerlist.com/" target="_blank">AnimeFillerList</a> so Moonfin
+                                <a href="https://www.animefillerlist.com/" target="_blank">AnimeFillerList</a> so Media M8
                                 clients can badge filler episodes. No account or API key is needed. Series are matched by
                                 title, falling back to the English and romaji titles behind their ids for libraries in other languages,
                                 and only shows the site actually lists are fetched.
@@ -6437,7 +6437,7 @@
                                 <option value="thumbnail">On the episode thumbnail</option>
                             </select>
                             <div class="fieldDescription">
-                                Applies to episode rows in Moonfin clients. Season and movie cards always draw the pill
+                                Applies to episode rows in Media M8 clients. Season and movie cards always draw the pill
                                 over the artwork, since they have no runtime line to sit next to.
                             </div>
                         </div>
@@ -6474,7 +6474,7 @@
                                 </label>
                             </div>
                             <div class="fieldDescription">
-                                A pill that is switched off is never sent to a client, so every Moonfin client agrees.
+                                A pill that is switched off is never sent to a client, so every Media M8 client agrees.
                                 The two canon options are off by default: nearly every episode of most shows is canon,
                                 so turning them on puts a pill on almost everything.
                             </div>
@@ -6493,7 +6493,7 @@
                                 <button type="button" id="AnimeMarkerClearBtn" is="emby-button" class="raised">Clear marker cache</button>
                             </div>
                             <div class="fieldDescription">
-                                Markers appear after the <strong>Moonfin Anime Markers Sync</strong> task has run. You can
+                                Markers appear after the <strong>Media M8 Anime Markers Sync</strong> task has run. You can
                                 start it now from Dashboard &rarr; Scheduled Tasks.
                             </div>
                             <div id="AnimeMarkerDiagStatus" style="margin-top:8px;font-size:0.9em;color:rgba(255,255,255,0.7);"></div>
@@ -6654,7 +6654,7 @@
                     <div class="verticalSection">
                         <h3 class="sectionTitle">Push Delivery</h3>
                         <div class="fieldDescription" style="margin-bottom: 1em;">
-                            Push is how phones hear about things while Moonfin is closed. Open apps get everything over
+                            Push is how phones hear about things while Media M8 is closed. Open apps get everything over
                             their live connection, with or without push. None of this needs Seerr.
                         </div>
                         <div class="checkboxContainer checkboxContainer-withDescription">
@@ -6706,7 +6706,7 @@
                                 <span id="PushTestStatus" role="status"></span>
                             </div>
                             <div class="fieldDescription">
-                                Goes to the phones you use Moonfin on yourself. It uses the saved settings, so save your
+                                Goes to the phones you use Media M8 on yourself. It uses the saved settings, so save your
                                 changes first.
                             </div>
                         </div>
@@ -6810,7 +6810,7 @@
                                 <input type="checkbox" id="WatchPartiesEnabled" is="emby-checkbox" />
                                 <span>Turn on Watch Parties</span>
                             </label>
-                            <div class="fieldDescription">Moonfin users on this server can start and join parties that Moonbase hosts.</div>
+                            <div class="fieldDescription">Media M8 users on this server can start and join parties that Moonbase hosts.</div>
                         </div>
                         <div class="checkboxContainer">
                             <label class="emby-checkbox-label">
@@ -6935,7 +6935,7 @@
                         <h3 class="sectionTitle">Copy A User's Settings</h3>
                         <div class="fieldDescription" style="margin-bottom: 0.8em;">
                             Start someone off with a setup you already like, or pick Defaults for everyone to start every
-                            new user off with it. Only Moonfin settings are copied. API keys and hidden Continue Watching
+                            new user off with it. Only Media M8 settings are copied. API keys and hidden Continue Watching
                             and Next Up items stay with each user.
                         </div>
 
@@ -6999,7 +6999,7 @@
                     <div class="verticalSection">
                         <h3 class="sectionTitle">Broadcast Message</h3>
                         <div class="fieldDescription" style="margin-bottom: 0.8em;">
-                            Send a message to all connected Moonfin clients right now. It is also saved to
+                            Send a message to all connected Media M8 clients right now. It is also saved to
                             the Messages tab, so users who were offline still see it later.
                             For anything you want to write properly, use the Messages tab instead.
                         </div>
@@ -7018,7 +7018,7 @@
                     <div class="verticalSection">
                         <h3 class="sectionTitle">Web Plugin Status</h3>
                         <div class="fieldDescription" style="margin-bottom: 1em;">
-                            <p>Moonfin uses the
+                            <p>Media M8 uses the
                                 <a href="https://github.com/IAmParadox27/jellyfin-plugin-file-transformation" target="_blank">File Transformation</a>
                                 plugin to inject a header button in Jellyfin Web.
                             </p>
@@ -7035,7 +7035,7 @@
                             </ol>
                             <p style="margin-top: 0.5em;">
                                 <strong>UI not loading?</strong> Go to <em>Dashboard &gt; Scheduled Tasks</em> and run the
-                                <strong>Moonfin Startup</strong> task once, then refresh your browser.
+                                <strong>Media M8 Startup</strong> task once, then refresh your browser.
                             </p>
                         </div>
                     </div>
@@ -7045,7 +7045,7 @@
                         <div class="verticalSection">
                             <h3 class="sectionTitle">Active Downloads</h3>
                             <div class="fieldDescription" style="margin-bottom: 1em;">
-                                Transcoded downloads Moonfin clients have in progress. Original quality downloads copy
+                                Transcoded downloads Media M8 clients have in progress. Original quality downloads copy
                                 the file as it is, so they don't show here. Regular playback transcodes are hidden too,
                                 since they already show on the Jellyfin dashboard.
                             </div>
@@ -12400,7 +12400,7 @@
                     }
 
                     var pathEl = document.querySelector('#MoonfinConfigBackupPath');
-                    if (pathEl) pathEl.textContent = status.backupPath || 'the Moonfin data folder';
+                    if (pathEl) pathEl.textContent = status.backupPath || 'the Media M8 data folder';
                     banner.style.display = '';
                 }, function() {
                     // An older server, or the endpoint is unreachable. Nothing useful to show.
@@ -13859,7 +13859,7 @@
                 function describePushTest(result) {
                     if (!result.pushEnabled) return 'Push is off, because the relay is switched off and there\'s no service account.';
                     var devices = result.devices || [];
-                    if (!devices.length) return 'You have no phone to send it to yet. Sign in to Moonfin on one, allow notifications there and try again.';
+                    if (!devices.length) return 'You have no phone to send it to yet. Sign in to Media M8 on one, allow notifications there and try again.';
                     var failed = devices.filter(function(device) { return !device.ok; });
                     return 'Sent to ' + (devices.length - failed.length) + ' of your ' + plural(devices.length, 'device') + '.' + failed.map(function(device) {
                         return ' ' + device.platform + ': ' + (device.dead ? 'this device no longer takes push, so it was removed.' : device.error || 'failed.');
@@ -13885,7 +13885,7 @@
                         };
                     }, function(result) {
                         return 'Connected to RomM' + (result.version ? ' ' + result.version : '') + '. ' +
-                            result.supportedPlatformCount + ' of its ' + result.platformCount + ' platforms play in Moonfin, with ' +
+                            result.supportedPlatformCount + ' of its ' + result.platformCount + ' platforms play in Media M8, with ' +
                             result.supportedRomCount + ' games between them.';
                     });
                 }
@@ -14942,7 +14942,7 @@
                         .then(function(response) { return response.status === 404 ? null : parseJsonResponse(response); })
                         .then(function(settings) {
                             if (request !== defaultsState.userRequest) return;
-                            if (!settings) throw new Error(userName(id) + ' has no saved Moonfin settings yet. They need to sign in to Moonfin once first.');
+                            if (!settings) throw new Error(userName(id) + ' has no saved Media M8 settings yet. They need to sign in to Media M8 once first.');
                             // Keeps an edit to the defaults made while this loaded.
                             collectActiveDefaults();
                             beginUserEdit(id, settings);
@@ -15176,7 +15176,7 @@
                         if (!on.length) { text = 'Pick at least one profile.'; ok = false; }
                         else if (state.users === 'pick' && !state.pickedUsers.length) { text = 'Add at least one user.'; ok = false; }
                         else if (pick && !summary.count) { text = 'Choose at least one setting.'; ok = false; }
-                        else if (destructive) text = 'Erases the Moonfin settings of ' + who + ' and starts them over from the ' + names + ' defaults, tailored settings included.';
+                        else if (destructive) text = 'Erases the Media M8 settings of ' + who + ' and starts them over from the ' + names + ' defaults, tailored settings included.';
                         else text = 'Writes ' + plural(pick ? summary.count : rows.length, pick ? 'picked default' : 'default') + ' into the ' + names + profileWord + ' of ' + who + '.';
                     } else {
                         var from = state.from ? userName(state.from) : '';
@@ -15261,7 +15261,7 @@
                     var keys = pickedKeys('apply');
                     var who = state.users === 'all' ? 'every user' : joinWithAnd(state.pickedUsers.map(userName));
                     var message = reset
-                        ? 'Reset ' + who + ' to the defaults?\n\nThis permanently erases their current Moonfin settings, device profiles and tailored settings included, and replaces them with the ' + joinWithAnd(on.map(function(e) { return e.label; })) + ' defaults.'
+                        ? 'Reset ' + who + ' to the defaults?\n\nThis permanently erases their current Media M8 settings, device profiles and tailored settings included, and replaces them with the ' + joinWithAnd(on.map(function(e) { return e.label; })) + ' defaults.'
                         : 'Apply the defaults to ' + who + '?\n\nEach default you push replaces that user\'s own choice for that setting. Everything else they chose stays.';
                     if (!window.confirm(message)) return;
                     var userIds = state.users === 'all' ? null : state.pickedUsers.slice();
@@ -15673,7 +15673,7 @@
                     for (var i=0; i<cancelBtns.length; i++) {
                         cancelBtns[i].addEventListener('click', function() {
                             var jid = this.getAttribute('data-jobid');
-                            if (confirm('Are you sure you want to cancel this download?\n\nWARNING: Because this forcefully closes an active HTTP stream, the Moonfin client will incorrectly assume the download completed successfully and will keep the partial video file on the device.\n\nOnly use this to free up server resources!')) {
+                            if (confirm('Are you sure you want to cancel this download?\n\nWARNING: Because this forcefully closes an active HTTP stream, the Media M8 client will incorrectly assume the download completed successfully and will keep the partial video file on the device.\n\nOnly use this to free up server resources!')) {
                                 ApiClient.ajax({ type: 'DELETE', url: ApiClient.getUrl("Moonfin/Transcodes/Active/" + jid) })
                                     .then(function() { loadActiveSyncs(); }, function() { loadActiveSyncs(); });
                             }

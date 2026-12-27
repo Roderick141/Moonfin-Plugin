@@ -132,7 +132,7 @@ const LAYOUT_KEYS={
 };
 const LAYOUT_NOTES={
   mediaBarRowPeek:'Only TVs and computers peek.',
-  bottomNavbarStyle:'Only Moonfin on phones draws this. TV apps skip it.',
+  bottomNavbarStyle:'Only Media M8 on phones draws this. TV apps skip it.',
   bookLibraryStyle:'Roku has one book layout and skips this.',
 };
 // The blocks each screen offers a layout tree, the same as the catalogs in

@@ -82,7 +82,7 @@ public class TmdbController : ControllerBase
             return Ok(new TmdbEpisodeRatingResponse
             {
                 Success = false,
-                Error = "No TMDB API key configured. Add your key in Moonfin Settings, or ask your server admin to set a server-wide key."
+                Error = "No TMDB API key configured. Add your key in Media M8 Settings, or ask your server admin to set a server-wide key."
             });
         }
 
@@ -180,7 +180,7 @@ public class TmdbController : ControllerBase
             return Ok(new TmdbSeasonRatingsResponse
             {
                 Success = false,
-                Error = "No TMDB API key configured. Add your key in Moonfin Settings, or ask your server admin to set a server-wide key."
+                Error = "No TMDB API key configured. Add your key in Media M8 Settings, or ask your server admin to set a server-wide key."
             });
         }
 
@@ -297,7 +297,7 @@ public class TmdbController : ControllerBase
             return Ok(new TmdbNextEpisodeResponse
             {
                 Success = false,
-                Error = "No TMDB API key configured. Add your key in Moonfin Settings, or ask your server admin to set a server-wide key."
+                Error = "No TMDB API key configured. Add your key in Media M8 Settings, or ask your server admin to set a server-wide key."
             });
         }
 
@@ -390,7 +390,7 @@ public class TmdbController : ControllerBase
             return Ok(new TmdbPersonLinksResponse
             {
                 Success = false,
-                Error = "No TMDB API key configured. Add your key in Moonfin Settings, or ask your server admin to set a server-wide key."
+                Error = "No TMDB API key configured. Add your key in Media M8 Settings, or ask your server admin to set a server-wide key."
             });
         }
 
@@ -486,7 +486,7 @@ public class TmdbController : ControllerBase
             return Ok(new TmdbReviewsResponse
             {
                 Success = false,
-                Error = "No TMDB API key configured. Add your key in Moonfin Settings, or ask your server admin to set a server-wide key."
+                Error = "No TMDB API key configured. Add your key in Media M8 Settings, or ask your server admin to set a server-wide key."
             });
         }
 

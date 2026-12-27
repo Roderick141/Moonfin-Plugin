@@ -16,10 +16,10 @@ namespace Emby.Plugins.Moonfin.Services
 {
     public class MdbListBatchTask : IScheduledTask
     {
-        public string Name => "Moonfin MDBList Ratings Sync";
+        public string Name => "Media M8 MDBList Ratings Sync";
         public string Key => "Moonfin.MdbList.BatchSync";
         public string Description => "Batch-fetches MDBList ratings for all movies and shows in the library.";
-        public string Category => "Moonfin";
+        public string Category => "Media M8";
 
         // The batch media-info endpoint accepts 100 ids even on non-supporter keys.
         private const int ApiBatchSize = 100;
